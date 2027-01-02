@@ -22,7 +22,7 @@ export default function Navbar() {
           {links.map(([label, href]) => (
             <li key={href}><Link href={href} onClick={() => setOpen(false)}>{label}</Link></li>
           ))}
-          <li><Link href="/login" className="rounded-full bg-emerald-700 px-4 py-1.5 text-white">Log in</Link></li>
+          <li><Link href="/login" className="rounded-full bg-emerald-700 px-4 py-1.5 text-white"><svg aria-hidden="true" viewBox="0 0 24 24" className="mr-1 inline h-4 w-4" fill="currentColor"><circle cx="12" cy="8" r="4" /><path d="M4 21a8 8 0 0 1 16 0z" /></svg>Log in</Link></li>
         </ul>
       </nav>
     </header>

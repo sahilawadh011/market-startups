@@ -4,6 +4,7 @@ export default function NewIdea() {
   return (
     <div className="mx-auto max-w-xl">
       <h1 className="text-2xl font-bold">Submit a new idea</h1>
+      <p className="mt-1 text-sm text-slate-600">Describe the problem and who has it. Saving is not connected yet.</p>
       <form className="mt-6 space-y-4 text-sm">
         <label className="block">Idea title<input className={field} placeholder="Tiffin service for hostel students" /></label>
         <label className="block">Problem<textarea className={field} rows="4" placeholder="What problem are you solving?" /></label>
